@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teddy Quote Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="teddy-section">
+      <img src="teddy.png" alt="Teddy Bear" class="teddy">
+      <div class="speech-bubble" id="teddyMessage">
+        Do you need a quote? I got you covered.<br>
+        Tell me which type do you need?
+      </div>
+    </div>
+
+    <button id="nextBtn">Next</button>
+    <button id="backBtn" style="display: none;">Back</button>
+
+    <div class="category-box" id="categoryBox">
+      <h3>Select a quote category:</h3>
+      <ul id="categoryList">
+        <li data-category="romantic">1. Romantic</li>
+        <li data-category="inspirational">2. Inspirational</li>
+        <li data-category="heartbreak">3. Heartbreak</li>
+        <li data-category="friendship">4. Friendship</li>
+        <li data-category="motivational">5. Motivational</li>
+        <li data-category="life">6. Life</li>
+        <li data-category="funny">7. Funny</li>
+        <li data-category="philosophical">8. Philosophical</li>
+        <li data-category="attitude">9. Attitude/Confidence</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
